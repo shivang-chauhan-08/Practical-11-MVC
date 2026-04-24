@@ -1,0 +1,29 @@
+﻿@model CRUD.Models.Person
+@{
+    ViewBag.Title = "Create";
+}
+
+<h2>Create Person</h2>
+
+@using (Html.BeginForm())
+{
+    @Html.LabelFor(m => m.Name)
+    @Html.TextBoxFor(m => m.Name)
+
+    <br />
+    <br />
+
+    @Html.LabelFor(m => m.DOB)
+    @Html.TextBoxFor(m => m.DOB, new { type = "date" })
+
+    <br />
+    <br />
+
+    @Html.LabelFor(m => m.Address)
+    @Html.TextAreaFor(m => m.Address)
+
+    <br />
+    <br />
+
+    <button type="submit">Add Person</button>
+}
